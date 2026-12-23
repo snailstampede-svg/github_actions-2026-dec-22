@@ -41,7 +41,7 @@ jobs:
 
       - name: Terraform Plan
         run: terraform plan -input=false -no-color -out=tfplan
-
+      
       - name: Upload Plan
         uses: actions/upload-artifact@v7
         with:
