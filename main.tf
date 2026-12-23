@@ -10,7 +10,7 @@ terraform {
 
   backend "s3" {
     bucket       = "seirfoundations-dec2026-state-files"
-    key          = "actions/state"
+    key          = "actions-Dec22/state"
     region       = "us-east-1"
     use_lockfile = true
     encrypt      = true
